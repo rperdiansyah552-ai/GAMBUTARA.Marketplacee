@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#245b2c">
+  <meta name="description" content="GAMBUTARA - Bioamelioran organik berbasis tandan kosong kelapa sawit untuk perbaikan kualitas tanah gambut Riau.">
+  <title>GAMBUTARA | Bioamelioran Organik</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#beranda" aria-label="GAMBUTARA beranda"><img src="assets/logo-gambutara.webp" alt="Logo GAMBUTARA"><span>GAMBUTARA<small>BIOAMELIORAN ORGANIK</small></span></a>
+  <nav><a href="#beranda">Beranda</a><a href="#produk">Produk Kami</a><a href="#tentang">Tentang GAMBUTARA</a></nav>
+  <button class="cart-button" id="openCart">🛒 <span>Keranjang</span><b id="cartCount">0</b></button>
+</header>
+<main>
+  <section class="hero" id="beranda">
+    <img class="hero-bg" src="assets/bioamelioran-gambutara.webp" alt="Bioamelioran organik untuk tanah pertanian">
+    <div class="hero-shade"></div><div class="hero-copy">
+      <img class="hero-logo" src="assets/logo-gambutara.webp" alt="Logo GAMBUTARA">
+      <span class="eyebrow">INOVASI PERTANIAN BERKELANJUTAN • RIAU</span>
+      <h1>Mengolah Limbah,<br><em>Merawat Gambut.</em></h1>
+      <p>Bioamelioran organik padat berbasis tandan kosong kelapa sawit (TKKS), dirancang untuk membantu perbaikan kualitas tanah gambut.</p>
+      <a class="primary-btn" href="#produk">JELAJAHI PRODUK <span>→</span></a>
+    </div>
+  </section>
+  <section class="intro section-wrap">
+    <span class="mini-label">SELAMAT DATANG DI GAMBUTARA</span><h2>Dari limbah sawit menjadi <span>solusi tanah.</span></h2>
+    <p>GAMBUTARA mengolah TKKS melalui proses pengomposan berbantuan konsorsium mikroorganisme lignoselulolitik indigenous asal gambut Riau, kemudian diperkaya bahan basa.</p>
+    <div class="feature-row">
+      <div><span>♻️</span><b>Memanfaatkan TKKS</b><small>Mengolah limbah perkebunan sawit</small></div>
+      <div><span>🌱</span><b>Mendukung perbaikan tanah</b><small>Dirancang untuk tanah gambut</small></div>
+      <div><span>🧫</span><b>Diproses secara biologis</b><small>Bioaktivator mikroorganisme indigenous</small></div>
+      <div><span>🍃</span><b>Berorientasi lingkungan</b><small>Mendorong pemanfaatan sumber daya lokal</small></div>
+    </div>
+  </section>
+  <section class="products-section section-wrap" id="produk">
+    <div class="section-heading"><div><span class="mini-label">PILIH UKURAN KEMASAN</span><h2>Produk <span>GAMBUTARA</span></h2></div><p>Tersedia dalam tiga varian kemasan untuk kebutuhan pekebun, kelompok tani, pembibitan, dan pengguna skala berbeda.</p></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+  <section class="about section-wrap" id="tentang"><div class="about-mark"><img src="assets/logo-gambutara.webp" alt="Logo GAMBUTARA"></div><div><span class="mini-label">KENALI INOVASI KAMI</span><h2>GAMBUTARA</h2><p>Bioamelioran organik padat berbahan utama TKKS terkomposkan (±85–90%), diperkaya abu janjang boiler PKS atau dolomit (±10–15%). Bioaktivator dirancang menggunakan konsorsium 4 bakteri dan 2 jamur lignoselulolitik indigenous tanah gambut Riau. <strong>“Mengolah Limbah, Merawat Gambut.”</strong></p></div></section>
+  <section class="info-strip section-wrap"><div><h3>Bagaimana GAMBUTARA dibuat?</h3><p>TKKS dicacah, diinokulasi bioaktivator lignoselulolitik indigenous, dikomposkan, lalu diperkaya bahan basa seperti abu janjang atau dolomit. Kematangan dan mutu produk direncanakan diperiksa melalui parameter C/N, pH, kadar air, warna, dan aroma.</p></div><img src="assets/bioamelioran-gambutara.webp" alt="Penggunaan bahan organik pada tanah"></section>
+</main>
+<footer><strong>GAMBUTARA</strong><span>Bioamelioran Organik Berbasis Limbah Tandan Kosong Kelapa Sawit</span><small>© 2026 GAMBUTARA • Mengolah Limbah, Merawat Gambut</small></footer>
+<div class="modal-backdrop" id="detailBackdrop"><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailName"><button class="close-btn" data-close="detailBackdrop">×</button><div class="detail-layout"><img id="detailImage" src="" alt=""><div class="detail-info"><span class="mini-label">PRODUK GAMBUTARA</span><h2 id="detailName"></h2><div class="detail-price" id="detailPrice"></div><p id="detailDescription"></p><div class="detail-block"><h3>Komposisi</h3><p id="detailComposition"></p></div><div class="detail-block"><h3>Keunggulan dan manfaat yang dituju</h3><p id="detailBenefits"></p></div><div class="detail-block"><h3>Berat bersih</h3><p id="detailWeight"></p></div><div class="quantity-line"><label for="detailQty">Jumlah kemasan</label><div class="qty-control"><button id="detailMinus">−</button><input id="detailQty" type="number" min="1" value="1"><button id="detailPlus">+</button></div></div><button class="primary-btn full" id="detailAdd">TAMBAH KE KERANJANG</button></div></div><p class="disclaimer">Keterangan teknis dan target mutu mengikuti proposal bisnis plan. Hasil perbaikan tanah dan dosis penggunaan perlu divalidasi melalui pengujian serta demplot.</p></section></div>
+<div class="drawer-backdrop" id="cartBackdrop"><aside class="cart-drawer" aria-label="Keranjang belanja"><div class="drawer-head"><div><span class="mini-label">PILIHAN PRODUK</span><h2>Keranjang</h2></div><button class="close-btn" data-close="cartBackdrop">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-row"><span>Total belanja</span><strong id="cartTotal">Rp0</strong></div><button class="primary-btn full" id="goCheckout">LANJUT CHECKOUT →</button><small>Pesanan diteruskan ke WhatsApp.</small></div></aside></div>
+<div class="modal-backdrop" id="checkoutBackdrop"><section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><button class="close-btn" data-close="checkoutBackdrop">×</button><span class="mini-label">PEMESANAN GAMBUTARA</span><h2 id="checkoutTitle">Data Pemesan</h2><p class="muted">Isi data berikut agar pesanan dapat dikonfirmasi melalui WhatsApp.</p><form id="checkoutForm"><label>Nama lengkap<input name="name" required placeholder="Nama penerima"></label><label>Nomor HP / WhatsApp<input name="phone" required type="tel" placeholder="08xxxxxxxxxx"></label><label>Alamat lengkap<textarea name="address" required rows="3" placeholder="Jalan, nomor rumah, RT/RW, kelurahan, kecamatan, kota"></textarea></label><label>Catatan tambahan <small>(opsional)</small><textarea name="notes" rows="2" placeholder="Catatan pesanan"></textarea></label><div class="checkout-total"><span>Total pesanan</span><strong id="checkoutTotal">Rp0</strong></div><button class="primary-btn full" type="submit">KIRIM PESANAN VIA WHATSAPP</button></form></section></div>
+<div class="toast" id="toast" role="status"></div><script src="script.js"></script>
+</body></html>
